@@ -113,7 +113,7 @@ Passwords are converted into SHA-256 hashes before being stored in the database.
 
 Example:
 
-```text
+
 User Password
       ↓
    SHA-256
@@ -345,8 +345,8 @@ BankingSystem/
 └── pom.xml
 ⚙️ Installation & Setup
 1. Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
-2. Create the database
+git clone https://github.com/sophiedlk/BankingSystem-Java-SQLServer.git
+3. Create the database
 
 Open Microsoft SQL Server Management Studio.
 
